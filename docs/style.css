@@ -1,0 +1,25 @@
+@font-face{font-family:Vollkorn;src:url(fonts/vollkorn-400-normal.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Vollkorn;src:url(fonts/vollkorn-400-italic.woff2);font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Vollkorn;src:url(fonts/vollkorn-700-normal.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:"Special Elite";src:url(fonts/special-elite.woff2);font-display:swap}
+*{box-sizing:border-box}
+html{background:#fdfaf1;-webkit-text-size-adjust:100%}
+body{margin:0;color:#33291f;font:400 1.3rem/1.6 Vollkorn,Georgia,serif}
+.hall{background:#efe3c4;overflow:hidden}
+.hall svg{display:block;width:100%;height:clamp(150px,27vw,60vh)}
+main,footer{width:min(33rem,100% - 3rem);margin:auto}
+h1{font-size:clamp(3rem,12vw,5rem);line-height:1;margin:3rem 0 .8rem;letter-spacing:-.02em}
+.before{font-size:1.05rem;line-height:1.5;font-style:italic}
+main p{margin:0 0 1.15rem;text-wrap:pretty}
+main p.gap{margin-top:3.6rem}
+section{margin:6.5rem 0 1.6rem;text-align:center}
+.chair{display:block;width:14rem;margin:0 auto .6rem;overflow:visible}
+.last{margin-top:3rem}
+h2{font-size:2.1rem;line-height:1.1;margin:0}
+.slip{background:#fff;box-shadow:0 2px 7px #33291f40;margin:2rem auto 2.4rem!important;position:relative;font:1.1rem/1.6 "Special Elite",monospace;padding:1.9rem 1.5rem 1.3rem;transform:rotate(-.8deg)}
+.slip::before{content:"";position:absolute;top:.6rem;left:50%;width:.85rem;height:.85rem;border-radius:50%;background:#c8443a;box-shadow:1px 3px 3px #0004}
+footer{border-top:1px solid #33291f40;margin-top:6rem;padding:1.4rem 0 4rem;font-size:1.02rem;line-height:1.55}
+footer p{margin:0 0 1rem}
+a{color:inherit;text-underline-offset:.15em}
+a:focus-visible{outline:3px solid #2f7a87;outline-offset:3px}
+@media print{section{break-inside:avoid;break-after:avoid}.slip{box-shadow:none;border:1px solid #999}body{font-size:12pt}}
